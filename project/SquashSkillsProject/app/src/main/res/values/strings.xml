@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Squash Skills</string>
+    <string name="preference_file_key">squash_skills_preferences</string>
+    <string name="last_assessor_name" />
+</resources>

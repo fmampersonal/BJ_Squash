@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "996215521212",
+    "project_id": "squash-assessments-2026-37dd8",
+    "storage_bucket": "squash-assessments-2026-37dd8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996215521212:android:985c50d55c791f837a75b9",
+        "android_client_info": {
+          "package_name": "ca.hccis.squash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBal1geMWSZPAYwd5wW-bdMVGJnoOvunmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
